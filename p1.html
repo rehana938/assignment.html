@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bahubali</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        /* Header */
+        .header {
+            background-color: #e0a43d;
+            color: white;
+            padding: 15px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        /* Navbar */
+        .navbar {
+            display: flex;
+            background-color: #e0a43d;
+            justify-content: space-around;
+            padding: 10px 0;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+        /* Main Content Layout */
+        .container {
+            display: flex;
+            padding: 15px;
+        }
+        .content {
+            border: 1px solid black;
+            flex: 3;
+            padding: 10px;
+        }
+        .sidebar {
+            border: 1px solid black;
+            border-right: 1px;
+            flex: 1;
+            padding: 10px;
+            border-left: 2px solid #ccc;
+        }
+        /* Image */
+        .image-box {
+            margin-top: 20px;
+            margin-bottom: 20px;
+            border: 2px solid black;
+        }
+        .image-box img {
+            width: 20%;
+            height: 20%;
+            border:1px solid black;
+        }
+        /* Footer */
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">Bahubali</div>
+
+    <!-- Navigation -->
+    <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#">Cast</a>
+        <a href="#">Songs</a>
+        <a href="#">Gallery</a>
+    </div>
+
+    <!-- Main content and sidebar -->
+    <div class="container">
+        <div class="content">
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum vero laboriosam esse 
+                facere impedit voluptatem, in quos voluptatibus assumenda reiciendis ipsa dignissimos 
+                dolorum? Ea possimus nesciunt alias. Iure, quo dolorem.
+            </p>
+            <hr>
+            <div class="image-box">
+                <img src="./img.png" alt="Bahubali Fight">
+            </div>
+        </div>
+        <div class="sidebar">
+            <p>Bahubali collection</p>
+            <p>Indian pride movie</p>
+            <p>Best film award</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">Bahubali movie re-release @ 2025</div>
+
+</body>
+</html>
